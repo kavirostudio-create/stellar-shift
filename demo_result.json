@@ -1,0 +1,34 @@
+{
+  "network": "stellar-testnet",
+  "at": "2026-12-29T09:52:42+00:00",
+  "agent_account": "GDLREXBFXL3TGEES57SUD6DSGIETSMGN6R2HRI25EZ25RAPZIPJ46SIQ",
+  "worker_account": "GCYUYH237CDMTKHPRR7MDQIXWQQDC22G25JI2VCWW7B4MR64ASGGSRU7",
+  "reviewer_account": "GBJ37WE6WRUDNXBXCYVB3SPVCAUFLALXINGA6Q56JKQ5DETHQ53E7BKQ",
+  "payments": [
+    {
+      "task_id": "task-001",
+      "amount_xlm": 25.0,
+      "memo": "shift:task-001",
+      "destination": "GCYUYH237CDMTKHPRR7MDQIXWQQDC22G25JI2VCWW7B4MR64ASGGSRU7",
+      "tx_hash": "090f535de30e656939001a2ba293fd6627d0d0644ca9ee90d1fa9b8cef295199",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/090f535de30e656939001a2ba293fd6627d0d0644ca9ee90d1fa9b8cef295199",
+      "horizon_successful": true
+    },
+    {
+      "task_id": "task-002",
+      "amount_xlm": 10.0,
+      "memo": "shift:task-002",
+      "destination": "GBJ37WE6WRUDNXBXCYVB3SPVCAUFLALXINGA6Q56JKQ5DETHQ53E7BKQ",
+      "tx_hash": "e89ec85b537ce1ace304c205d905f4605d1c993cd153a26a6576998802d1ef4e",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/e89ec85b537ce1ace304c205d905f4605d1c993cd153a26a6576998802d1ef4e",
+      "horizon_successful": true
+    }
+  ],
+  "policy_refusal": "budget rule: 50.0 XLM exceeds earned net 40.0 XLM",
+  "ledger": {
+    "earned": 40.0,
+    "spent": 35.0,
+    "net": 5.0
+  },
+  "agent_balance_after": 9964.99998
+}
